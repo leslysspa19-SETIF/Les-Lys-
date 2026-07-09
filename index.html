@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Les Lys SPA – Institut de beauté et bien-être à Sétif. Massage, hammam, manucure, pédicure, soins des cheveux, épilation. Réservez votre moment de détente." />
+  <meta name="keywords" content="spa sétif, hammam sétif, massage sétif, institut beauté sétif, les lys spa" />
+  <title>Les Lys SPA – Institut de Beauté & Bien-être | Sétif</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== LOADER ===== -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <img src="Logos.png" alt="Les Lys SPA" class="loader__logo-img" />
+      <div class="loader__text">Les Lys <span>SPA</span></div>
+      <div class="loader__bar"><div class="loader__progress"></div></div>
+    </div>
+  </div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar" class="navbar" role="navigation" aria-label="Navigation principale">
+    <div class="nav__container">
+      <a href="#hero" class="nav__logo" aria-label="Les Lys SPA – Accueil">
+        <img src="Logos.png" alt="Les Lys SPA Logo" />
+        <span>Les Lys <em>SPA</em></span>
+      </a>
+
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#hero" class="nav__link active" data-fr="Accueil" data-ar="الرئيسية">Accueil</a></li>
+        <li><a href="#services" class="nav__link" data-fr="Services" data-ar="خدماتنا">Services</a></li>
+        <li><a href="#about" class="nav__link" data-fr="À propos" data-ar="من نحن">À propos</a></li>
+        <li><a href="#reviews" class="nav__link" data-fr="Avis" data-ar="آراء">Avis</a></li>
+        <li><a href="#contact" class="nav__link" data-fr="Contact" data-ar="اتصل بنا">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <a href="tel:0562056942" class="nav__phone" aria-label="Appeler le spa">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.4 19.79 19.79 0 0 1 1.61 4.83 2 2 0 0 1 3.6 2.62h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.3A16 16 0 0 0 13.6 16a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 18z"/></svg>
+          <span dir="ltr">0562 05 69 42</span>
+        </a>
+        <button class="lang-toggle" id="langToggle" aria-label="Changer de langue">
+          <span id="langLabel">ع</span>
+        </button>
+        <a href="#booking" class="btn btn--gold" data-fr="Réserver" data-ar="احجزي الآن">Réserver</a>
+        <button class="nav__burger" id="navBurger" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" class="hero">
+    <div class="hero__bg">
+      <div class="hero__overlay"></div>
+      <img src="facade.jpg" alt="Façade Les Lys SPA Sétif" class="hero__photo" />
+    </div>
+
+    <div class="hero__content">
+      <div class="hero__logo-wrap" data-animate="fade-up">
+        <img src="Logos.png" alt="Les Lys SPA" class="hero__logo" />
+      </div>
+
+      <div class="hero__eyebrow" data-animate="fade-up" data-delay="100">
+        <span class="hero__dot"></span>
+        <span data-fr="Institut de Beauté & Bien-être · Sétif" data-ar="معهد التجميل والعافية · سطيف">Institut de Beauté & Bien-être · Sétif</span>
+        <span class="hero__dot"></span>
+      </div>
+
+      <h1 class="hero__title" data-animate="fade-up" data-delay="150">
+        <span class="hero__title-line" data-fr="Les Lys" data-ar="أزهار الزنبق">LES LYS</span>
+        <em class="hero__title-em" data-fr="SPA" data-ar="سبا">SPA</em>
+      </h1>
+      
+
+      <p class="hero__subtitle" data-animate="fade-up" data-delay="200" data-fr="Transformez le stress en Sérénité" data-ar="حوّل التوتر إلى سكينة">
+        Transformez le stress en Sérénité
+      </p>
+      
+
+      <p class="hero__desc" data-animate="fade-up" data-delay="300" data-fr="Offrez à votre corps et à votre esprit une parenthèse de douceur et de sérénité dans un cadre raffiné et relaxant." data-ar="أهدي جسدكِ وروحكِ لحظة من النعومة والسكينة في أجواء راقية وهادئة.">
+        Offrez à votre corps et à votre esprit une parenthèse de douceur et de sérénité dans un cadre raffiné et relaxant.
+      </p>
+
+      <div class="hero__cta" data-animate="fade-up" data-delay="400">
+        <a href="https://wa.me/213562056942" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <span data-fr="WhatsApp" data-ar="واتساب">WhatsApp</span>
+        </a>
+        <a href="tel:0562056942" class="btn btn--primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.4 19.79 19.79 0 0 1 1.61 4.83 2 2 0 0 1 3.6 2.62h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.3A16 16 0 0 0 13.6 16a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 18z"/></svg>
+          <span data-fr="Appeler" data-ar="اتصل بنا">Appeler</span>
+        </a>
+        <a href="https://maps.app.goo.gl/jf2Q6ZJzmGi7itde8" target="_blank" rel="noopener noreferrer" class="btn btn--outline">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span data-fr="Voir sur la carte" data-ar="عرض الموقع">Voir sur la carte</span>
+        </a>
+      </div>
+
+      <div class="hero__badges" data-animate="fade-up" data-delay="500">
+        <div class="hero__badge">
+          <div class="hero__badge-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <span data-fr="Professionnels expérimentés" data-ar="محترفون متمرسون">Professionnels expérimentés</span>
+        </div>
+        <div class="hero__badge">
+          <div class="hero__badge-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+          </div>
+          <span data-fr="Produits de qualité" data-ar="منتجات فاخرة">Produits de qualité</span>
+        </div>
+        <div class="hero__badge">
+          <div class="hero__badge-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <span data-fr="Hygiène parfaite" data-ar="نظافة تامة">Hygiène parfaite</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#services" class="hero__scroll" aria-label="Défiler vers le bas">
+      <span class="hero__scroll-text" data-fr="Découvrir" data-ar="اكتشفي">Découvrir</span>
+      <div class="hero__scroll-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+      </div>
+    </a>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="section services" data-observe>
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <span class="section__eyebrow" data-fr="Nos Services" data-ar="خدماتنا">Nos Services</span>
+        <h2 class="section__title" data-fr="Découvrez nos prestations" data-ar="اكتشفي خدماتنا">Découvrez nos prestations</h2>
+        <div class="section__divider"><span>✦</span></div>
+        <p class="section__subtitle" data-fr="Tous les massages du monde, hammam traditionnel maghrébin, nettoyage de peau, manucure, pédicure, soins des cheveux, épilation. Tous nos services sont pour hommes et femmes." data-ar="جميع أنواع المساج، حمام تقليدي مغاربي، تنظيف البشرة، مانيكور، باديكور، عناية بالشعر، إزالة الشعر. جميع خدماتنا للنساء والرجال.">Tous les massages du monde, hammam traditionnel maghrébin, nettoyage de peau, manucure, pédicure, soins des cheveux, épilation. Tous nos services sont pour hommes et femmes.</p>
+      </div>
+
+      <div class="services__grid">
+
+        <article class="service-card" data-animate="fade-up" data-delay="0">
+          <div class="service-card__image">
+            <img src="R4.JPG" alt="Massage relaxant Les Lys SPA" loading="lazy" />
+            <div class="service-card__overlay"></div>
+            <span class="service-card__tag" data-fr="Bien-être" data-ar="عافية">Bien-être</span>
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title" data-fr="Massage" data-ar="مساج">Massage</h3>
+            <p class="service-card__desc" data-fr="Détendez-vous avec nos massages relaxants et thérapeutiques, adaptés à vos besoins." data-ar="استرخي مع مساجاتنا الرخية والعلاجية، المصممة خصيصاً لاحتياجاتكِ.">Détendez-vous avec nos massages relaxants et thérapeutiques, adaptés à vos besoins.</p>
+            <a href="#booking" class="service-card__link" data-fr="Réserver ce soin →" data-ar="احجزي الآن ←">Réserver ce soin →</a>
+          </div>
+        </article>
+
+        <article class="service-card" data-animate="fade-up" data-delay="80">
+          <div class="service-card__image">
+            <img src="R3.JPG" alt="Hammam traditionnel Les Lys SPA" loading="lazy" />
+            <div class="service-card__overlay"></div>
+            <span class="service-card__tag" data-fr="Tradition" data-ar="تراث">Tradition</span>
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title" data-fr="Hammam traditionnel" data-ar="حمام مغربي تقليدي">Hammam traditionnel</h3>
+            <p class="service-card__desc" data-fr="Hammam maghrébin traditionnel au savon beldi, aux plantes de Tebrima et aux sels de bain." data-ar="حمام مغاربي تقليدي بالصابون البلدي، أعشاب التبريمة وملح الحمام.">Hammam maghrébin traditionnel au savon beldi, aux plantes de Tebrima et aux sels de bain.</p>
+            <a href="#booking" class="service-card__link" data-fr="Réserver ce soin →" data-ar="احجزي الآن ←">Réserver ce soin →</a>
+          </div>
+        </article>
+
+        <article class="service-card" data-animate="fade-up" data-delay="160">
+          <div class="service-card__image">
+            <img src="R3.JPG" alt="Nettoyage de peau Les Lys SPA" loading="lazy" />
+            <div class="service-card__overlay"></div>
+            <span class="service-card__tag" data-fr="Pureté" data-ar="نقاء">Pureté</span>
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title" data-fr="Nettoyage de peau" data-ar="تنظيف البشرة">Nettoyage de peau</h3>
+            <p class="service-card__desc" data-fr="Offrez à votre visage un nettoyage profond et une peau lumineuse grâce à nos soins experts." data-ar="قدمي لبشرتك تنظيفاً عميقاً وبشرة مشرقة مع عناية خبرائنا.">Offrez à votre visage un nettoyage profond et une peau lumineuse grâce à nos soins experts.</p>
+            <a href="#booking" class="service-card__link" data-fr="Réserver ce soin →" data-ar="احجزي الآن ←">Réserver ce soin →</a>
+          </div>
+        </article>
+
+        <article class="service-card" data-animate="fade-up" data-delay="240">
+          <div class="service-card__image">
+            <img src="R2.JPG" alt="Manucure Les Lys SPA" loading="lazy" />
+            <div class="service-card__overlay"></div>
+            <span class="service-card__tag" data-fr="Beauté" data-ar="جمال">Beauté</span>
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title" data-fr="Manucure" data-ar="عناية باليدين">Manucure</h3>
+            <p class="service-card__desc" data-fr="Sublimez vos mains avec nos soins et beauté des ongles, pour un résultat impeccable." data-ar="أبرزي جمال يديكِ بعنايتنا للأظافر، لنتيجة أنيقة لا تُضاهى.">Sublimez vos mains avec nos soins et beauté des ongles, pour un résultat impeccable.</p>
+            <a href="#booking" class="service-card__link" data-fr="Réserver ce soin →" data-ar="احجزي الآن ←">Réserver ce soin →</a>
+          </div>
+        </article>
+
+        <article class="service-card" data-animate="fade-up" data-delay="320">
+          <div class="service-card__image">
+            <img src="R9.jpg" alt="Pédicure VIP Les Lys SPA" loading="lazy" />
+            <div class="service-card__overlay"></div>
+            <span class="service-card__tag" data-fr="Relaxation" data-ar="استرخاء">Relaxation</span>
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title" data-fr="Pédicure" data-ar="عناية بالأرجل">Pédicure</h3>
+            <p class="service-card__desc" data-fr="Prenez soin de vos pieds avec nos soins complets et relaxants pour une sensation de légèreté." data-ar="اعتني بقدميكِ مع عنايتنا الشاملة والمريحة للشعور بالخفة.">Prenez soin de vos pieds avec nos soins complets et relaxants pour une sensation de légèreté.</p>
+            <a href="#booking" class="service-card__link" data-fr="Réserver ce soin →" data-ar="احجزي الآن ←">Réserver ce soin →</a>
+          </div>
+        </article>
+
+        <article class="service-card" data-animate="fade-up" data-delay="400">
+          <div class="service-card__image">
+            <img src="R8.jpg" alt="Soins des cheveux Les Lys SPA" loading="lazy" />
+            <div class="service-card__overlay"></div>
+            <span class="service-card__tag" data-fr="Cheveux" data-ar="شعر">Cheveux</span>
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title" data-fr="Soins des cheveux" data-ar="عناية بالشعر">Soins des cheveux</h3>
+            <p class="service-card__desc" data-fr="Nourrissez et revitalisez vos cheveux avec nos soins professionnels adaptés à chaque type." data-ar="غذي شعركِ وأعيدي له حيويته بعناياتنا المهنية المناسبة لكل نوع.">Nourrissez et revitalisez vos cheveux avec nos soins professionnels adaptés à chaque type.</p>
+            <a href="#booking" class="service-card__link" data-fr="Réserver ce soin →" data-ar="احجزي الآن ←">Réserver ce soin →</a>
+          </div>
+        </article>
+
+        <article class="service-card" data-animate="fade-up" data-delay="480">
+          <div class="service-card__image">
+            <img src="R10.jpg" alt="Épilation Les Lys SPA" loading="lazy" />
+            <div class="service-card__overlay"></div>
+            <span class="service-card__tag" data-fr="Douceur" data-ar="نعومة">Douceur</span>
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title" data-fr="Épilation" data-ar="إزالة الشعر">Épilation</h3>
+            <p class="service-card__desc" data-fr="Une peau douce et soyeuse grâce à nos services d'épilation professionnels et soignés." data-ar="بشرة ناعمة وحريرية مع خدمات إزالة الشعر المهنية والمتقنة.">Une peau douce et soyeuse grâce à nos services d'épilation professionnels et soignés.</p>
+            <a href="#booking" class="service-card__link" data-fr="Réserver ce soin →" data-ar="احجزي الآن ←">Réserver ce soin →</a>
+          </div>
+        </article>
+
+        <article class="service-card service-card--offer" data-animate="fade-up" data-delay="560">
+          <div class="service-card__image">
+            <img src="R7.png" alt="Offre VIP Complète Les Lys SPA" loading="lazy" />
+            <div class="service-card__overlay"></div>
+            <span class="service-card__tag service-card__tag--price" data-fr="19900 DA" data-ar="19900 دج">19900 DA</span>
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title" data-fr="Offre VIP Complète" data-ar="عرض VIP الشامل">Offre VIP Complète</h3>
+            <p class="service-card__desc" data-fr="Hammam traditionnel complet, massage relaxant, nettoyage de peau, manucure et pédicure." data-ar="حمام تقليدي كامل، مساج استرخائي، تنظيف البشرة، عناية باليدين وعناية بالأرجل.">Hammam traditionnel complet, massage relaxant, nettoyage de peau, manucure et pédicure.</p>
+            <a href="#booking" class="service-card__link" data-fr="Réserver cette offre →" data-ar="احجزي هذا العرض ←">Réserver cette offre →</a>
+          </div>
+        </article>
+
+        <article class="service-card service-card--offer" data-animate="fade-up" data-delay="640">
+          <div class="service-card__image">
+            <img src="R6.png" alt="Beauté Algérienne Homme Les Lys SPA" loading="lazy" />
+            <div class="service-card__overlay"></div>
+            <span class="service-card__tag service-card__tag--price" data-fr="9900 DA" data-ar="9900 دج">9900 DA</span>
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title" data-fr="Beauté Algérienne Homme" data-ar="عرض الرجل الجزائري">Beauté Algérienne Homme</h3>
+            <p class="service-card__desc" data-fr="Hammam traditionnel, massage relaxant et nettoyage de peau." data-ar="حمام تقليدي، مساج استرخائي وتنظيف البشرة.">Hammam traditionnel, massage relaxant et nettoyage de peau.</p>
+            <a href="#booking" class="service-card__link" data-fr="Réserver cette offre →" data-ar="احجزي هذا العرض ←">Réserver cette offre →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section about" data-observe>
+    <div class="container about__container">
+      <div class="about__media" data-animate="fade-right">
+        <div class="about__img-frame">
+          <img src="facade.jpg" alt="Façade Les Lys SPA – Sétif" class="about__img about__img--main" loading="lazy" />
+          <img src="Logos.png" alt="Les Lys SPA Logo" class="about__img about__img--accent" loading="lazy" />
+          <div class="about__badge-float">
+            <span class="about__years">5<sup>+</sup></span>
+            <span data-fr="Années d'excellence" data-ar="سنوات من التميز">Années d'excellence</span>
+          </div>
+        </div>
+      </div>
+      <div class="about__content" data-animate="fade-left">
+        <span class="section__eyebrow" data-fr="À propos de nous" data-ar="من نحن">À propos de nous</span>
+        <h2 class="section__title section__title--left" data-fr="Un lieu dédié à votre bien-être" data-ar="مكان مخصص لراحتكِ">Un lieu dédié à votre bien-être</h2>
+        <div class="section__divider section__divider--left"><span>✦</span></div>
+        <p class="about__text" data-fr="Les Lys SPA est un institut de beauté et de bien-être spécialisé dans la détente et l'embellissement, au cœur de Sétif. Chaque soin est réalisé avec les meilleurs produits et par des professionnelles expertes." data-ar="أزهار الزنبق سبا هو معهد للتجميل والعافية متخصص في الاسترخاء والتجميل، في قلب مدينة سطيف. كل عناية تُنجز بأفضل المنتجات وعلى يد متخصصات خبيرات.">
+          Les Lys SPA est un institut de beauté et de bien-être spécialisé dans la détente et l'embellissement, au cœur de Sétif. Chaque soin est réalisé avec les meilleurs produits et par des professionnelles expertes.
+        </p>
+
+        <div class="about__features">
+          <div class="about__feature">
+            <div class="about__feature-icon">✦</div>
+            <div>
+              <strong data-fr="Pour femmes et hommes" data-ar="للنساء والرجال">Pour femmes et hommes</strong>
+              <p data-fr="Un espace de bien-être ouvert à tous." data-ar="فضاء عافية مفتوح للجميع.">Un espace de bien-être ouvert à tous.</p>
+            </div>
+          </div>
+          <div class="about__feature">
+            <div class="about__feature-icon">✦</div>
+            <div>
+              <strong data-fr="Produits premium certifiés" data-ar="منتجات فاخرة معتمدة">Produits premium certifiés</strong>
+              <p data-fr="Nous sélectionnons les meilleures marques pour votre peau." data-ar="نختار أفضل الماركات لبشرتكِ.">Nous sélectionnons les meilleures marques pour votre peau.</p>
+            </div>
+          </div>
+          <div class="about__feature">
+            <div class="about__feature-icon">✦</div>
+            <div>
+              <strong data-fr="Hygiène irréprochable" data-ar="نظافة لا تشوبها شائبة">Hygiène irréprochable</strong>
+              <p data-fr="Protocoles stricts pour votre sécurité et confort." data-ar="بروتوكولات صارمة لسلامتكِ وراحتكِ.">Protocoles stricts pour votre sécurité et confort.</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="#booking" class="btn btn--primary" data-fr="Prendre rendez-vous" data-ar="احجزي موعداً">Prendre rendez-vous</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ARABIC WELCOME / SLOGAN ===== -->
+  <section class="arabic-section" data-observe>
+    <div class="container">
+      <div class="arabic-section__inner" data-animate="fade-up">
+        <p class="arabic-section__label" dir="rtl">شعارنا: حوّل التوتر إلى سكينة</p>
+        <h2 class="arabic-section__title" dir="rtl">Les lys spa : أزهار الزنبق سبا</h2>
+        <p class="arabic-section__text">Notre slogan : Transformez le stress en Sérénité</p>
+        <a href="#booking" class="btn btn--gold arabic-section__btn" dir="rtl">احجزي الآن</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats" data-observe>
+    <div class="container">
+      <div class="stats__grid">
+        <div class="stats__item" data-animate="fade-up" data-delay="0">
+          <span class="stats__number" data-count="5000">0</span><span class="stats__suffix">+</span>
+          <p data-fr="Clientes satisfaites" data-ar="عميلة راضية">Clientes satisfaites</p>
+        </div>
+        <div class="stats__item stats__item--gold" data-animate="fade-up" data-delay="100">
+          <span class="stats__number" data-count="5">0</span><span class="stats__suffix">+</span>
+          <p data-fr="Années d'expérience" data-ar="سنوات من الخبرة">Années d'expérience</p>
+        </div>
+        <div class="stats__item" data-animate="fade-up" data-delay="200">
+          <span class="stats__number" data-count="100">0</span><span class="stats__suffix">%</span>
+          <p data-fr="Satisfaction" data-ar="رضا">Satisfaction</p>
+        </div>
+        <div class="stats__item" data-animate="fade-up" data-delay="300">
+          <span class="stats__number" data-count="7">0</span><span class="stats__suffix">+</span>
+          <p data-fr="Services exclusifs" data-ar="خدمة حصرية">Services exclusifs</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS ===== -->
+  <section id="reviews" class="section reviews" data-observe>
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <span class="section__eyebrow" data-fr="Avis clientes" data-ar="آراء عميلاتنا">Avis clientes</span>
+        <h2 class="section__title" data-fr="Elles nous ont fait confiance" data-ar="وثقن بنا">Elles nous ont fait confiance</h2>
+        <div class="section__divider"><span>✦</span></div>
+      </div>
+
+      <div class="reviews__slider" id="reviewsSlider">
+        <div class="reviews__track" id="reviewsTrack">
+
+          <div class="review-card">
+            <div class="review-card__stars" aria-label="5 étoiles">★★★★★</div>
+            <p class="review-card__text" data-fr='"Un endroit magnifique, propre et très relaxant. Le personnel est aux petits soins. Je recommande à 100% !"' data-ar='"مكان رائع ونظيف ومريح جداً. الفريق يعتني بكِ بكل اهتمام. أنصح به بنسبة 100%!"'>
+              "Un endroit magnifique, propre et très relaxant. Le personnel est aux petits soins. Je recommande à 100% !"
+            </p>
+            <div class="review-card__author">
+              <div class="review-card__avatar review-card__avatar--1">S</div>
+              <div><strong>Sonia B.</strong><span data-fr="Cliente fidèle" data-ar="عميلة وفية">Cliente fidèle</span></div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-card__stars" aria-label="5 étoiles">★★★★★</div>
+            <p class="review-card__text" data-fr='"Meilleur institut de Sétif ! J\'ai adoré le hammam et le massage, une vraie parenthèse de détente."' data-ar='"أفضل معهد في سطيف! أحببت الحمام والمساج، لحظة راحة حقيقية."'>
+              "Meilleur institut de Sétif ! J'ai adoré le hammam et le massage, une vraie parenthèse de détente."
+            </p>
+            <div class="review-card__author">
+              <div class="review-card__avatar review-card__avatar--2">N</div>
+              <div><strong>Nadia K.</strong><span data-fr="Cliente satisfaite" data-ar="عميلة راضية">Cliente satisfaite</span></div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-card__stars" aria-label="5 étoiles">★★★★★</div>
+            <p class="review-card__text" data-fr='"Accueil chaleureux, prestations de qualité et ambiance zen. Merci Les Lys SPA !"' data-ar='"استقبال حار، خدمات راقية وأجواء زن. شكراً لسبا Les Lys!"'>
+              "Accueil chaleureux, prestations de qualité et ambiance zen. Merci Les Lys SPA !"
+            </p>
+            <div class="review-card__author">
+              <div class="review-card__avatar review-card__avatar--3">A</div>
+              <div><strong>Amel R.</strong><span data-fr="Cliente fidèle" data-ar="عميلة وفية">Cliente fidèle</span></div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-card__stars" aria-label="5 étoiles">★★★★★</div>
+            <p class="review-card__text" data-fr='"Le soin manucure était parfait ! Mes mains n\'ont jamais été aussi belles. Personnel très professionnel."' data-ar='"عناية المانيكور كانت مثالية! يداي لم تكونا بهذا الجمال من قبل. الفريق محترف جداً."'>
+              "Le soin manucure était parfait ! Mes mains n'ont jamais été aussi belles. Personnel très professionnel."
+            </p>
+            <div class="review-card__author">
+              <div class="review-card__avatar review-card__avatar--4">Y</div>
+              <div><strong>Yasmine M.</strong><span data-fr="Nouvelle cliente" data-ar="عميلة جديدة">Nouvelle cliente</span></div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-card__stars" aria-label="5 étoiles">★★★★★</div>
+            <p class="review-card__text" data-fr='"Je viens régulièrement et je ne suis jamais déçue. L\'atmosphère est divine et les soins sont excellents !"' data-ar='"أزوره بانتظام ولا أخيب أبداً. الجو رائع والعناية ممتازة!"'>
+              "Je viens régulièrement et je ne suis jamais déçue. L'atmosphère est divine et les soins sont excellents !"
+            </p>
+            <div class="review-card__author">
+              <div class="review-card__avatar review-card__avatar--5">L</div>
+              <div><strong>Lyna F.</strong><span data-fr="Cliente VIP" data-ar="عميلة VIP">Cliente VIP</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="reviews__dots" id="reviewsDots" aria-label="Navigation avis"></div>
+    </div>
+  </section>
+
+  <!-- ===== BOOKING ===== -->
+  <section id="booking" class="section booking" data-observe>
+    <div class="container">
+      <div class="booking__inner">
+        <div class="booking__info" data-animate="fade-right">
+          <span class="section__eyebrow section__eyebrow--light" data-fr="Réservation" data-ar="الحجز">Réservation</span>
+          <h2 class="section__title section__title--light" data-fr="Réservez votre moment" data-ar="احجزي لحظتكِ">Réservez votre moment</h2>
+          <div class="section__divider section__divider--light"><span>✦</span></div>
+          <p data-fr="Nous vous rappelons dans les 2 heures suivant votre demande pour confirmer votre rendez-vous." data-ar="سنتصل بكِ خلال ساعتين من طلبكِ لتأكيد موعدكِ.">Nous vous rappelons dans les 2 heures suivant votre demande pour confirmer votre rendez-vous.</p>
+          <div class="booking__contact-links">
+            <a href="tel:0562056942" class="booking__contact-item" dir="ltr">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.4 19.79 19.79 0 0 1 1.61 4.83 2 2 0 0 1 3.6 2.62h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.3A16 16 0 0 0 13.6 16a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 18z"/></svg>
+              0562 05 69 42
+            </a>
+            <a href="tel:0781018174" class="booking__contact-item" dir="ltr">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.4 19.79 19.79 0 0 1 1.61 4.83 2 2 0 0 1 3.6 2.62h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.3A16 16 0 0 0 13.6 16a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 18z"/></svg>
+              0781 01 81 74
+            </a>
+            <a href="https://wa.me/213562056942" target="_blank" rel="noopener noreferrer" class="booking__contact-item" dir="ltr">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp : 0562 05 69 42
+            </a>
+          </div>
+        </div>
+
+        <div class="booking__form-wrap" data-animate="fade-left">
+          <form class="booking__form" id="bookingForm" novalidate>
+            <div class="form__row">
+              <div class="form__group">
+                <label for="fname" data-fr="Prénom & Nom" data-ar="الاسم الكامل">Prénom & Nom</label>
+                <input type="text" id="fname" name="name" placeholder="Votre nom complet" required autocomplete="name" />
+                <span class="form__error" role="alert"></span>
+              </div>
+              <div class="form__group">
+                <label for="fphone" data-fr="Téléphone" data-ar="رقم الهاتف">Téléphone</label>
+                <input type="tel" id="fphone" name="phone" placeholder="06XXXXXXXX" required autocomplete="tel" />
+                <span class="form__error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form__row">
+              <div class="form__group form__group--full">
+                <label data-fr="Services souhaités" data-ar="الخدمات المطلوبة">Services souhaités</label>
+                <div class="form__checkboxes" id="servicesCheckboxes">
+                  <label class="form__checkbox-item">
+                    <input type="checkbox" name="services" value="Hammam traditionnel" data-fr="Hammam traditionnel" data-ar="حمام مغاربي تقليدي" />
+                    <span class="form__checkbox-box"></span>
+                    <span class="form__checkbox-label" data-fr="Hammam traditionnel" data-ar="حمام مغاربي تقليدي">Hammam traditionnel</span>
+                  </label>
+                  <label class="form__checkbox-item">
+                    <input type="checkbox" name="services" value="Massage relaxant" data-fr="Massage relaxant" data-ar="مساج للاسترخاء" />
+                    <span class="form__checkbox-box"></span>
+                    <span class="form__checkbox-label" data-fr="Massage relaxant" data-ar="مساج للاسترخاء">Massage relaxant</span>
+                  </label>
+                  <label class="form__checkbox-item">
+                    <input type="checkbox" name="services" value="Nettoyage de peau" data-fr="Nettoyage de peau" data-ar="تنظيف البشرة" />
+                    <span class="form__checkbox-box"></span>
+                    <span class="form__checkbox-label" data-fr="Nettoyage de peau" data-ar="تنظيف البشرة">Nettoyage de peau</span>
+                  </label>
+                  <label class="form__checkbox-item">
+                    <input type="checkbox" name="services" value="Manucure" data-fr="Manucure" data-ar="عناية باليدين" />
+                    <span class="form__checkbox-box"></span>
+                    <span class="form__checkbox-label" data-fr="Manucure" data-ar="عناية باليدين">Manucure</span>
+                  </label>
+                  <label class="form__checkbox-item">
+                    <input type="checkbox" name="services" value="Pédicure" data-fr="Pédicure" data-ar="عناية بالأرجل" />
+                    <span class="form__checkbox-box"></span>
+                    <span class="form__checkbox-label" data-fr="Pédicure" data-ar="عناية بالأرجل">Pédicure</span>
+                  </label>
+                  <label class="form__checkbox-item">
+                    <input type="checkbox" name="services" value="Épilation" data-fr="Épilation" data-ar="إزالة الشعر" />
+                    <span class="form__checkbox-box"></span>
+                    <span class="form__checkbox-label" data-fr="Épilation" data-ar="إزالة الشعر">Épilation</span>
+                  </label>
+                  <label class="form__checkbox-item">
+                    <input type="checkbox" name="services" value="Soins des cheveux" data-fr="Soins des cheveux" data-ar="العناية بالشعر" />
+                    <span class="form__checkbox-box"></span>
+                    <span class="form__checkbox-label" data-fr="Soins des cheveux" data-ar="العناية بالشعر">Soins des cheveux</span>
+                  </label>
+                  <label class="form__checkbox-item">
+                    <input type="checkbox" name="services" value="Offre Beauté Algérienne Homme" data-fr="Offre Beauté Algérienne Homme" data-ar="عرض الجمال" />
+                    <span class="form__checkbox-box"></span>
+                    <span class="form__checkbox-label" data-fr="Offre Beauté Algérienne Homme" data-ar="عرض الجمال">Offre Beauté Algérienne Homme</span>
+                  </label>
+                  <label class="form__checkbox-item">
+                    <input type="checkbox" name="services" value="Offre VIP Complète" data-fr="Offre VIP Complète" data-ar="عرض VIP للاسترخاء" />
+                    <span class="form__checkbox-box"></span>
+                    <span class="form__checkbox-label" data-fr="Offre VIP Complète" data-ar="عرض VIP للاسترخاء">Offre VIP Complète</span>
+                  </label>
+                </div>
+                <span class="form__error" id="servicesError" role="alert"></span>
+              </div>
+              <div class="form__group">
+                <label for="fdate" data-fr="Date souhaitée" data-ar="التاريخ المطلوب">Date souhaitée</label>
+                <input type="date" id="fdate" name="date" required />
+                <span class="form__error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form__row">
+              <div class="form__group">
+                <label for="ftime" data-fr="Heure préférée" data-ar="الوقت المفضل">Heure préférée</label>
+                <select id="ftime" name="time" required>
+                  <option value="" data-fr="Choisir un horaire" data-ar="اختاري الوقت">Choisir un horaire</option>
+                  <option>09:00</option><option>09:30</option><option>10:00</option><option>10:30</option>
+                  <option>11:00</option><option>11:30</option><option>12:00</option><option>14:00</option>
+                  <option>14:30</option><option>15:00</option><option>15:30</option><option>16:00</option>
+                  <option>16:30</option><option>17:00</option><option>17:30</option><option>18:00</option>
+                  <option>18:30</option><option>19:00</option><option>19:30</option><option>20:00</option>
+                </select>
+                <span class="form__error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form__group">
+              <label for="fmessage" data-fr="Message (optionnel)" data-ar="رسالة (اختياري)">Message (optionnel)</label>
+              <textarea id="fmessage" name="message" placeholder="Vos demandes spéciales ou questions…" rows="3"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              <span data-fr="Confirmer ma réservation" data-ar="تأكيد حجزي">Confirmer ma réservation</span>
+            </button>
+
+            <div class="form__success" id="formSuccess" hidden>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-fr="Merci ! Nous vous contacterons très prochainement pour confirmer votre rendez-vous." data-ar="شكراً! سنتصل بكِ قريباً لتأكيد موعدكِ.">Merci ! Nous vous contacterons très prochainement pour confirmer votre rendez-vous.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section contact" data-observe>
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <span class="section__eyebrow" data-fr="Contact" data-ar="اتصل بنا">Contact</span>
+        <h2 class="section__title" data-fr="Nous trouver" data-ar="أين نجدنا">Nous trouver</h2>
+        <div class="section__divider"><span>✦</span></div>
+      </div>
+
+      <div class="contact__grid">
+        <div class="contact__info" data-animate="fade-right">
+          <div class="contact__card">
+            <div class="contact__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.4 19.79 19.79 0 0 1 1.61 4.83 2 2 0 0 1 3.6 2.62h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.3A16 16 0 0 0 13.6 16a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 18z"/></svg>
+            </div>
+            <div>
+              <strong data-fr="Téléphone" data-ar="الهاتف">Téléphone</strong>
+              <a href="tel:0562056942" dir="ltr">0562 05 69 42</a>
+              <a href="tel:0781018174" dir="ltr">0781 01 81 74</a>
+              <a href="tel:039800370" dir="ltr">039 80 03 70</a>
+            </div>
+          </div>
+
+          <div class="contact__card">
+            <div class="contact__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <strong data-fr="Email" data-ar="البريد الإلكتروني">Email</strong>
+              <a href="mailto:lyspasetif@gmail.com">lyspasetif@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact__card">
+            <div class="contact__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <strong data-fr="Adresse" data-ar="العنوان">Adresse</strong>
+              <span data-fr="Rue Dall'aayachi Cité Lasarssa, Sétif" data-ar="شارع دالي العياشي حي لعرارسة، سطيف">Rue Dall'aayachi Cité Lasarssa, Sétif</span>
+            </div>
+          </div>
+
+          <div class="contact__card">
+            <div class="contact__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <strong data-fr="Horaires" data-ar="أوقات العمل">Horaires</strong>
+              <span data-fr="Tous les jours : 09:00 – 21:00" data-ar="يومياً: 09:00 – 21:00">Tous les jours : 09:00 – 21:00</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION LOCALISATION : lien Google Maps conservé -->
+        <div class="contact__map" data-animate="fade-left">
+          <a href="https://maps.app.goo.gl/jf2Q6ZJzmGi7itde8" target="_blank" rel="noopener noreferrer" class="contact__map-link" aria-label="Voir sur Google Maps">
+            <div class="contact__map-placeholder">
+              <div class="contact__map-pin" aria-hidden="true">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <span data-fr="Voir sur Google Maps →" data-ar="عرض على خرائط Google ←">Voir sur Google Maps →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__top">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <img src="Logos.png" alt="Les Lys SPA" loading="lazy" />
+            <div><span>Les Lys</span><em>SPA</em></div>
+          </div>
+          <p data-fr="Transformez le stress en sérénité. Institut de beauté et de détente au cœur de Sétif." data-ar="حوّل التوتر إلى سكينة. معهد للتجميل والاسترخاء في قلب سطيف.">Transformez le stress en sérénité. Institut de beauté et de détente au cœur de Sétif.</p>
+          <div class="footer__social">
+            <a href="https://wa.me/213562056942" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="footer__social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__nav">
+          <h4 data-fr="Navigation" data-ar="التنقل">Navigation</h4>
+          <ul>
+            <li><a href="#hero" data-fr="Accueil" data-ar="الرئيسية">Accueil</a></li>
+            <li><a href="#services" data-fr="Nos services" data-ar="خدماتنا">Nos services</a></li>
+            <li><a href="#about" data-fr="À propos" data-ar="من نحن">À propos</a></li>
+            <li><a href="#reviews" data-fr="Avis clientes" data-ar="آراء العميلات">Avis clientes</a></li>
+            <li><a href="#contact" data-fr="Contact" data-ar="اتصل بنا">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__contact-info">
+          <h4 data-fr="Informations" data-ar="معلومات">Informations</h4>
+          <div class="footer__info-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span data-fr="Cité Lasarssa, Sétif" data-ar="حي لعرارسة، سطيف">Cité Lasarssa, Sétif</span>
+          </div>
+          <div class="footer__info-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.4 19.79 19.79 0 0 1 1.61 4.83 2 2 0 0 1 3.6 2.62h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.3A16 16 0 0 0 13.6 16a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 18z"/></svg>
+            <a href="tel:0562056942" dir="ltr">0562 05 69 42</a>
+          </div>
+          <div class="footer__info-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span data-fr="Ouvert 09:00 – 21:00" data-ar="مفتوح 09:00 – 21:00">Ouvert 09:00 – 21:00</span>
+          </div>
+          <div class="footer__info-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:lyspasetif@gmail.com">lyspasetif@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>© <span id="footerYear"></span> Les Lys SPA – <span data-fr="Tous droits réservés" data-ar="جميع الحقوق محفوظة">Tous droits réservés</span></p>
+        <p><span data-fr="Site réalisé avec" data-ar="موقع أُنجز بـ">Site réalisé avec</span> ♥ <span data-fr="à Sétif" data-ar="في سطيف">à Sétif</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button id="backToTop" class="back-to-top" aria-label="Retour en haut" hidden>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+  <!-- ===== WHATSAPP FLOAT ===== -->
+  <a href="https://wa.me/213562056942" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Contacter sur WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
